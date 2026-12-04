@@ -1,15 +1,15 @@
 # Hey, I'm Dawson. Welcome to my world.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about-me-oak-platform-v37.5.png">
+  <img src="assets/about-me-oak-platform-v37.5.webp" width="100%" alt="An animated oak studio with a coding desk, blue chair, and a kite visible through an arched window overlooking a lemon tree.">
+</picture>
+
 ## About Me
 
 Let me show you what I’ve built. Here you’ll find a collection of projects that showcase my skills and give you a feel for who I am. Building things is my creative outlet. It’s where I get to follow my curiosity and see where it takes me.
 
 I graduated from San José State University with a Bachelor of Science in Computer Science, and I’m trilingual in English, Vietnamese, and Spanish. My work ranges from full-stack web apps and embedded systems to games, simulations, and interactive 3D tools. Feel free to look around and explore whatever catches your eye.
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about-me-oak-platform-v37.5.png">
-  <img src="assets/about-me-oak-platform-v37.5.webp" width="100%" alt="An animated oak studio with a coding desk, blue chair, and a kite visible through an arched window overlooking a lemon tree.">
-</picture>
 
 ## Projects
 
