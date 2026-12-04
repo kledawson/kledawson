@@ -6,6 +6,7 @@ For future updates, add the date and a short summary under the affected section.
 
 ## General README and published updates
 
+- **2026-12-03** · Moved the opening artwork between the welcome heading and About Me. [View commit](https://github.com/kledawson/kledawson/commit/162466c0a440be088ed0c4c0b9543326de711e80).
 - **2026-12-03** · Added the [Oak Platform artwork](assets/about-me-oak-platform-v37.5.webp) under About Me and a [still for reduced motion](assets/about-me-oak-platform-v37.5.png). Started this changelog.
 
 | Date and time (PT) | Published change | Commit |
