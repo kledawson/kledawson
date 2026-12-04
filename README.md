@@ -6,6 +6,11 @@ Let me show you what I’ve built. Here you’ll find a collection of projects t
 
 I graduated from San José State University with a Bachelor of Science in Computer Science, and I’m trilingual in English, Vietnamese, and Spanish. My work ranges from full-stack web apps and embedded systems to games, simulations, and interactive 3D tools. Feel free to look around and explore whatever catches your eye.
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/about-me-oak-platform-v37.5.png">
+  <img src="assets/about-me-oak-platform-v37.5.webp" width="100%" alt="An animated oak studio with a coding desk, blue chair, and a kite visible through an arched window overlooking a lemon tree.">
+</picture>
+
 ## Projects
 
 <p align="center"><a href="#user-content-worlds"><img src="assets/worlds.gif" width="24.9%" alt="Worlds"></a><a href="#user-content-labs"><img src="assets/labs.gif" width="24.9%" alt="Labs"></a><a href="#user-content-systems"><img src="assets/systems.gif" width="24.9%" alt="Systems"></a><a href="#user-content-apps"><img src="assets/apps.gif" width="24.9%" alt="Apps"></a></p>
@@ -86,4 +91,4 @@ Placeholder description.
 
 ## Contacts
 
-<p align="right"><sub>v6.5</sub></p>
+<p align="right"><sub><a href="CHANGELOG.md">Profile changelog</a> · v6.5</sub></p>
