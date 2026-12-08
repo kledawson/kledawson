@@ -17,7 +17,7 @@ I graduated from San José State University with a Bachelor of Science in Comput
 
 ## Worlds
 
-<img src="assets/worlds-banner-placeholder.webp" width="100%" alt="A miniature waterfront town, garden, bridge, and collection of 3D assets on a navy tray.">
+<img src="assets/worlds-banner-placeholder.gif" width="100%" alt="A miniature waterfront town, garden, bridge, and collection of 3D assets on a navy tray.">
 
 #### Pocket Workshop · 3D Portfolio Website
 
