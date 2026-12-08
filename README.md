@@ -37,9 +37,9 @@ Placeholder description.
 
 `C++` · `openFrameworks` · `OpenGL` · `Visual Studio`
 
-The landing pad is in sight, and the fuel gauge is dropping. You’ve got a few bursts of thrust left to slow the descent and line up for touchdown. Make it down in one piece, then swap in a Mars terrain mesh and try the descent somewhere new.
+The landing pad is in sight, and the fuel gauge is dropping. Careful bursts of thrust guide the lander toward a gentle touchdown. Make it down in one piece, then swap in a Mars terrain mesh and try the descent somewhere new.
 
-The simulator models lunar gravity, directional thrust, rotation, and fuel use. Track altitude and fuel, switch between four camera modes, and see how descent speed changes the landing outcome. Inspect the terrain with directional lighting and a spotlight, or switch to wireframe and vertex views. An octree supports terrain picking and collision detection, with overlays for the lander’s bounds and contact cells. The lander gets an upward push on contact. You can also drag in another spacecraft model, toggle its light, and tune particle effects.
+The simulator models lunar gravity, directional thrust, rotation, and fuel use. Track altitude and fuel, switch between four camera modes, and see how descent speed changes the landing outcome. Inspect the terrain with directional lighting and a spotlight, or switch to wireframe and vertex views. An octree supports terrain picking and collision detection, with overlays for the lander’s bounds and contact cells. A collision response pushes the lander away from the surface. You can also drag in another spacecraft model, toggle its light, and tune particle effects.
 
 ---
 
@@ -47,7 +47,7 @@ The simulator models lunar gravity, directional thrust, rotation, and fuel use. 
 
 `C++` · `openFrameworks` · `Visual Studio`
 
-Fred is a duck, he’s lost in space, and space debris is the only ammunition he has. Give the thrusters a burst, swing him around, and make the shot count. Every hit buys him a little more time to figure out how he got here.
+Fred is a duck, he’s lost in space, and space debris is the only ammunition he has. With a burst of thrust, he turns to face his pursuers and sends the debris flying. Every hit buys him a little more time to figure out how he got here.
 
 Use thrust and rotation to dodge pursuers across three difficulty settings. Collisions drain energy, a hit earns some back, and a timer records how long Fred stays in flight. Hits trigger particle bursts and sound effects. The control panel lets you adjust player thrust, enemy count, and spawn rate, or display the player heading vector.
 
@@ -57,7 +57,7 @@ Use thrust and rotation to dodge pursuers across three difficulty settings. Coll
 
 `Java` · `JavaFX` · `Maven` · `IntelliJ IDEA`
 
-A farmer’s quiet day on the ranch ends when the slimes show up. The tools in the shed will have to do, and every lull is a chance to grab supplies. By the time the next wave arrives, keeping the ranch in one piece is the only chore that matters.
+A farmer’s quiet day on the ranch ends when the slimes show up. Armed with whatever tools are at hand, the farmer gathers supplies between attacks and prepares for each new wave. It’s going to take more than a day’s work to keep this ranch safe.
 
 Aim melee swings and ranged shots with the mouse, collect wood, stone, and gold, and upgrade your boots, armor, and weapons. Slimes navigate around obstacles and grow more numerous and stronger over time. Original pixel art, music, and sound effects give the ranch its own character.
 
