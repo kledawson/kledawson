@@ -17,11 +17,13 @@ I graduated from San José State University with a Bachelor of Science in Comput
 
 ## Worlds
 
+<br>
+
 #### Pocket Workshop · 3D Portfolio Website
 
-*Work in progress · Coming soon*
-
 `JavaScript` · `React` · `Three.js` · `React Three Fiber` · `Rapier`
+
+*Work in progress · Coming soon*
 
 ---
 
@@ -63,9 +65,9 @@ A farmer’s quiet day on the ranch ends when the slimes show up. Armed with wha
 
 Aim melee swings and ranged shots with the mouse, collect wood, stone, and gold, and upgrade your boots, armor, and weapons. Slimes navigate around obstacles and grow more numerous and stronger over time. Original pixel art, music, and sound effects give the ranch its own character.
 
----
-
 ## Labs
+
+<br>
 
 #### Python Scripts
 
@@ -75,9 +77,9 @@ A collection of small experiments, exercises, and useful scripts built while exp
 
 The collection covers data structures, algorithms, file handling, and web scraping. Each script explores a different problem or technique.
 
----
-
 ## Systems
+
+<br>
 
 #### STM32 Telemetry Console
 
@@ -85,9 +87,9 @@ The collection covers data structures, algorithms, file handling, and web scrapi
 
 An STM32 and MPU6050 stream motion data to a Python console for live plots, 3D orientation, recording, and replay. The browser demo uses simulated data and includes fault injection.
 
----
-
 ## Apps
+
+<br>
 
 #### Job Autofill
 
@@ -110,8 +112,6 @@ Placeholder description.
 *Sample tech stack*
 
 Placeholder description.
-
----
 
 ## Technical Skills
 
