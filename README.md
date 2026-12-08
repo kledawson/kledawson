@@ -83,9 +83,11 @@ The collection covers data structures, algorithms, file handling, and web scrapi
 
 #### STM32 Telemetry Console
 
-`C` · `STM32` · `FreeRTOS` · `Python` · `UART` · `I²C`
+`C` · `Python` · `FreeRTOS` · `STM32CubeIDE` · `STM32CubeMX` · `STM32F401RE` · `MPU6050`
 
-An STM32 and MPU6050 stream motion data to a Python console for live plots, 3D orientation, recording, and replay. The browser demo uses simulated data and includes fault injection.
+A sensor picks up your movement and brings a 3D model to life on screen. Tilt and turn the board to see the model move with it, watch the plots respond, and record a session to revisit later. When the hardware isn’t nearby, you can explore the console with simulated motion.
+
+An STM32 reads acceleration and rotation from a six-axis MPU6050 accelerometer and gyroscope, then streams checksummed telemetry to a Python console. The console displays live plots and 3D orientation, supports calibration and session replay, and includes fault injection to explore how the system detects and recovers from errors.
 
 <br>
 
