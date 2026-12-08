@@ -6,6 +6,7 @@ For future updates, add the date and a short summary under the affected section.
 
 ## General README and published updates
 
+- **2026-12-07** · Expanded the STM32 Telemetry Console description and grouped its tech stack. [View commit](https://github.com/kledawson/kledawson/commit/685ccdafe98abd6f232b86b65e3eea32ab4767f6).
 - **2026-12-07** · Moved category spacing above the headings, keeping project dividers within each category. [View commit](https://github.com/kledawson/kledawson/commit/d67514f663fc2fd05bd30a3c54a268577f9d8e74).
 - **2026-12-07** · Refined category spacing, removed extra section dividers, and moved Pocket Workshop’s status below its tech stack. [View commit](https://github.com/kledawson/kledawson/commit/b3862f5ba355f18ccf52885547fa2232054822dc).
 - **2026-12-07** · Enlarged the Worlds, Labs, Systems, and Apps headings. [View commit](https://github.com/kledawson/kledawson/commit/a3a62abfa382c3692dc6176b22f4101961ac055b).
