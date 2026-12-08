@@ -6,6 +6,7 @@ For future updates, add the date and a short summary under the affected section.
 
 ## General README and published updates
 
+- **2026-12-07** · Refined category spacing, removed extra section dividers, and moved Pocket Workshop’s status below its tech stack. [View commit](https://github.com/kledawson/kledawson/commit/b3862f5ba355f18ccf52885547fa2232054822dc).
 - **2026-12-07** · Enlarged the Worlds, Labs, Systems, and Apps headings. [View commit](https://github.com/kledawson/kledawson/commit/a3a62abfa382c3692dc6176b22f4101961ac055b).
 - **2026-12-07** · Added the Asset Library and Python Scripts descriptions and refined the Apollo and Fred introductions.
 - **2026-12-07** · Smoothed the Apollo, Fred, and Slime Time descriptions. [View commit](https://github.com/kledawson/kledawson/commit/e0498bc42df5f521ed450d8d34d9a57ec39bb1e0).
