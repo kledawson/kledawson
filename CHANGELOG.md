@@ -6,6 +6,8 @@ For future updates, add the date and a short summary under the affected section.
 
 ## General README and published updates
 
+- **2026-12-07** · Restored the previous category heading layout and moved the navigation hint closer to the artwork. [View commit](https://github.com/kledawson/kledawson/commit/b0f4d5fbe3abb10f4d59383ead1f8f7ee516fae3) · [Earlier layout](https://github.com/kledawson/kledawson/blob/31f0b7e809893ba370a49dfd8eaabe79291b1d00/README.md)
+
 - **2026-12-07** · Matched category dividers to project dividers and added a navigation hint. [View commit](https://github.com/kledawson/kledawson/commit/21cc87e0a763784689ddd5f088327cdb0c9e86b0) · [Previous README layout](https://github.com/kledawson/kledawson/blob/31f0b7e809893ba370a49dfd8eaabe79291b1d00/README.md).
 - **2026-12-07** · Standardized category heading spacing across the profile. [View commit](https://github.com/kledawson/kledawson/commit/31f0b7e809893ba370a49dfd8eaabe79291b1d00).
 - **2026-12-07** · Expanded the STM32 Telemetry Console description and grouped its tech stack. [View commit](https://github.com/kledawson/kledawson/commit/685ccdafe98abd6f232b86b65e3eea32ab4767f6).
