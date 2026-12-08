@@ -15,7 +15,7 @@ I graduated from San José State University with a Bachelor of Science in Comput
 
 <p align="center"><a href="#user-content-worlds"><img src="assets/worlds.gif" width="24.9%" alt="Worlds"></a><a href="#user-content-labs"><img src="assets/labs.gif" width="24.9%" alt="Labs"></a><a href="#user-content-systems"><img src="assets/systems.gif" width="24.9%" alt="Systems"></a><a href="#user-content-apps"><img src="assets/apps.gif" width="24.9%" alt="Apps"></a></p>
 
-### Worlds
+## Worlds
 
 #### Pocket Workshop · 3D Portfolio Website
 
@@ -65,7 +65,7 @@ Aim melee swings and ranged shots with the mouse, collect wood, stone, and gold,
 
 ---
 
-### Labs
+## Labs
 
 #### Python Scripts
 
@@ -77,7 +77,7 @@ The collection covers data structures, algorithms, file handling, and web scrapi
 
 ---
 
-### Systems
+## Systems
 
 #### STM32 Telemetry Console
 
@@ -87,7 +87,7 @@ An STM32 and MPU6050 stream motion data to a Python console for live plots, 3D o
 
 ---
 
-### Apps
+## Apps
 
 #### Job Autofill
 
