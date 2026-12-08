@@ -6,6 +6,7 @@ For future updates, add the date and a short summary under the affected section.
 
 ## General README and published updates
 
+- **2026-12-07** · Added the Asset Library and Python Scripts descriptions and refined the Apollo and Fred introductions.
 - **2026-12-07** · Smoothed the Apollo, Fred, and Slime Time descriptions. [View commit](https://github.com/kledawson/kledawson/commit/e0498bc42df5f521ed450d8d34d9a57ec39bb1e0).
 - **2026-12-07** · Added the Pocket Workshop preview entry and filled in tech stacks and descriptions for Apollo 15 Lunar Descent, Fred: Lost in Space, and Slime Time.
 - **2026-12-03** · Moved the opening artwork between the welcome heading and About Me. [View commit](https://github.com/kledawson/kledawson/commit/162466c0a440be088ed0c4c0b9543326de711e80).

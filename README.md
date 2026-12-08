@@ -27,9 +27,11 @@ I graduated from San José State University with a Bachelor of Science in Comput
 
 #### Interactive 3D Asset Library
 
-*Sample tech stack*
+`JavaScript` · `React` · `Three.js` · `React Three Fiber` · `Rapier` · `Express.js`
 
-Placeholder description.
+A workshop is taking shape, one object at a time. Tools hang within reach, surrounded by everything from colorful blocks and ramps to parcels and paints. Take a look around and see which interactive 3D assets catch your eye. Each collection brings its own little scene to life, with details waiting to be discovered.
+
+Built alongside my upcoming 3D portfolio, the library lets me create and test the models that will populate its world. Orbit each asset, edit its parts and materials, and try a drop test to see how it behaves. Saved edits update linked scenes, and a GLB importer lets you preview a model of your own.
 
 ---
 
@@ -37,7 +39,7 @@ Placeholder description.
 
 `C++` · `openFrameworks` · `OpenGL` · `Visual Studio`
 
-The landing pad is in sight, and the fuel gauge is dropping. Careful bursts of thrust guide the lander toward a gentle touchdown. Make it down in one piece, then swap in a Mars terrain mesh and try the descent somewhere new.
+The landing pad is in sight, and the fuel gauge is dropping. Ease the lander toward the surface and find a safe place to touch down. Make it down in one piece, then swap in a Mars terrain mesh and try the descent somewhere new.
 
 The simulator models lunar gravity, directional thrust, rotation, and fuel use. Track altitude and fuel, switch between four camera modes, and see how descent speed changes the landing outcome. Inspect the terrain with directional lighting and a spotlight, or switch to wireframe and vertex views. An octree supports terrain picking and collision detection, with overlays for the lander’s bounds and contact cells. A collision response pushes the lander away from the surface. You can also drag in another spacecraft model, toggle its light, and tune particle effects.
 
@@ -47,7 +49,7 @@ The simulator models lunar gravity, directional thrust, rotation, and fuel use. 
 
 `C++` · `openFrameworks` · `Visual Studio`
 
-Fred is a duck, he’s lost in space, and space debris is the only ammunition he has. With a burst of thrust, he turns to face his pursuers and sends the debris flying. Every hit buys him a little more time to figure out how he got here.
+Fred is a duck, he’s lost in space, and space debris is the only ammunition he has. With his pursuers closing in, he’ll need to dodge, turn, and send a few pieces of space debris their way. Every hit buys him a little more time to figure out how he got here.
 
 Use thrust and rotation to dodge pursuers across three difficulty settings. Collisions drain energy, a hit earns some back, and a timer records how long Fred stays in flight. Hits trigger particle bursts and sound effects. The control panel lets you adjust player thrust, enemy count, and spawn rate, or display the player heading vector.
 
@@ -64,6 +66,16 @@ Aim melee swings and ranged shots with the mouse, collect wood, stone, and gold,
 ---
 
 ### Labs
+
+#### Python Scripts
+
+`Python`
+
+A collection of small experiments, exercises, and useful scripts built while exploring Python.
+
+The collection covers data structures, algorithms, file handling, and web scraping. Each script explores a different problem or technique.
+
+---
 
 ### Systems
 
